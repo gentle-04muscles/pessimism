@@ -113,6 +113,13 @@ markdownlint '**/*.md'
 
 If markdownlint reports any issues, please fix them before submitting your pull request.
 
+## Local Development Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/gentle-04muscles/pessimism.git
+   cd pessimism
+
 ## Testing
 
 ### Unit Tests
